@@ -1,0 +1,15 @@
+{
+  "name": "patchsight",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PatchSight — Autonomous Visual Incident Commander powered by Nebius Token Factory, NVIDIA Nemotron 3.5 Super VL, Tavily & Composio",
+  "license": "MIT",
+  "author": "Saddam Malik <https://saddammalik.com>",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:web": "npm --prefix web run dev",
+    "build": "npm --prefix server run build && npm --prefix web run build",
+    "test": "npm --prefix server test",
+    "eval": "npm --prefix server run eval"
+  }
+}

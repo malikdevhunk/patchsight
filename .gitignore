@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.local
+qa-*.png
+live-*.png
+demo-video/
+.DS_Store
