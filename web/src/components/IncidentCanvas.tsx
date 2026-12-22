@@ -74,7 +74,7 @@ export const IncidentCanvas: React.FC<Props> = ({
 
         {/* Nemotron VL Forensic Bounding Boxes */}
         {showBoxes &&
-          scenario.boundingBoxes.map((box: BoundingBox) => {
+          scenario.boundingBoxes.map((box: BoundingBox, boxIndex: number) => {
             const isSelected = selectedBoxId === box.id;
             const borderColor =
               box.severity === "critical"
@@ -105,7 +105,7 @@ export const IncidentCanvas: React.FC<Props> = ({
                 }`}
               >
                 <span
-                  className={`absolute -top-5 left-0 whitespace-nowrap rounded px-1.5 py-0.5 font-mono text-[10px] font-semibold tracking-tight shadow-sm ${badgeColor}`}
+                  className={`absolute whitespace-nowrap rounded px-1.5 py-0.5 font-mono text-[10px] font-semibold tracking-tight shadow-sm ${badgeColor} ${box.id === "bbox-2" ? "top-0 right-[calc(100%+6px)]" : box.id === "bbox-g3" ? "top-6 right-[calc(100%+6px)]" : boxIndex === 1 ? "-bottom-5 left-0" : "-top-5 left-0"}`}
                 >
                   {box.label}
                 </span>
